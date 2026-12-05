@@ -1,10 +1,10 @@
 {
-  "resource_digest": "883c724b1757e73f4a295586f67bdf4f4ffde63e20d40a6265f0c653c43b9bce",
+  "resource_digest": "6b05a665b5f629fa2d42ad9a6cd5abbd5409379d1a020c261748e29e1583bcc7",
   "resources": {
     "https://phishing.army/download/phishing_army_blocklist.txt": {
-      "sha256": "c37df951e53240080304529726f448aea13fc704ab49d0e3e9cdcf2b7e859148",
+      "sha256": "6f82e8106bfa0c55e2b91ff663bdcc2f8a23d5c23f59b25f8bac6996e8f5fdf1",
       "format": "text",
-      "entries": 145951
+      "entries": 147011
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs": {
       "sha256": "dc397cd816482fc2e294f8e882dcb7865518adab537f16ffd3a3057ce7ef3604",
@@ -422,24 +422,24 @@
       "entries": 80
     },
     "https://ruleset-mirror.skk.moe/Clash/domainset/reject.txt": {
-      "sha256": "686e6f6d61007b9ca4bc582e4bbf67e6ce934e1419a3dfdd834b826c074a03ee",
+      "sha256": "0b10010557cdf3002e8d6376b2b6794f24ff4cc6883a80bb991951335d62ffab",
       "format": "text",
-      "entries": 149069
+      "entries": 149228
     },
     "https://ruleset-mirror.skk.moe/Clash/non_ip/reject.txt": {
-      "sha256": "ceacf75837b98abca5de803622676b596cd43a03772cb08720f6773052a89b36",
+      "sha256": "382a882c9e9ee4936e3b4bf550a1da3f798ca50ea456ef60890dbd70b9953d62",
       "format": "text",
-      "entries": 370
+      "entries": 368
     },
     "https://ruleset.skk.moe/Clash/domainset/reject.txt": {
-      "sha256": "686e6f6d61007b9ca4bc582e4bbf67e6ce934e1419a3dfdd834b826c074a03ee",
+      "sha256": "0b10010557cdf3002e8d6376b2b6794f24ff4cc6883a80bb991951335d62ffab",
       "format": "text",
-      "entries": 149069
+      "entries": 149228
     },
     "https://ruleset.skk.moe/Clash/non_ip/reject.txt": {
-      "sha256": "ceacf75837b98abca5de803622676b596cd43a03772cb08720f6773052a89b36",
+      "sha256": "382a882c9e9ee4936e3b4bf550a1da3f798ca50ea456ef60890dbd70b9953d62",
       "format": "text",
-      "entries": 370
+      "entries": 368
     }
   },
   "scope": "资源内容和公开配置检查；不代表设备或服务器验收"
