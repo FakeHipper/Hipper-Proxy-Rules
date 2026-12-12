@@ -1,15 +1,15 @@
 {
-  "resource_digest": "a7fae2f13b7468f352aa1a38554e913612133d8fec3ad8839ac0743b6b2cc910",
+  "resource_digest": "241b873926460a3a3b5c5cb8f369375a0e277fceb9c8b7cccfddd8dfda34bc38",
   "resources": {
     "https://phishing.army/download/phishing_army_blocklist.txt": {
-      "sha256": "4c883e91d84fa050d0385b6a8a25eb63acea67f9a9412313e7f245956e1fb71c",
+      "sha256": "046e196cd78b2174203e7115b2ae14e888247d85df8ae798583803b848491723",
       "format": "text",
-      "entries": 151018
+      "entries": 150396
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs": {
-      "sha256": "f4c2b73e2dc0b278aec117fa6a40047d5a3816b6d5e7d63e7ebcfa6a501fcb27",
+      "sha256": "fd433638fa52f50a68faa91e2899899f51c02cf31bb300a4720e976e2873147d",
       "format": "mrs",
-      "bytes": 24825
+      "bytes": 24832
     },
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Amazon/Amazon.yaml": {
       "sha256": "b027faaea79923ba80ec1f7828aecb99f647774e1e1676fd74d6d05c8e4b6853",
@@ -422,9 +422,9 @@
       "entries": 80
     },
     "https://ruleset-mirror.skk.moe/Clash/domainset/reject.txt": {
-      "sha256": "caa7e7e242f742910f20fef98bf0b12cfe8832a9a7aae6d2cfbc044b126e24b0",
+      "sha256": "c49e9ddea3ed87df5f814af6eb8ed43b82bb70eaed4eec99f699793ae3d46ca5",
       "format": "text",
-      "entries": 148503
+      "entries": 148590
     },
     "https://ruleset-mirror.skk.moe/Clash/non_ip/reject.txt": {
       "sha256": "311f9ddd227e92f4daf7416e7f1c55b6a2ce76b4a7f9d20f16815d9cfa1f2c35",
@@ -432,9 +432,9 @@
       "entries": 375
     },
     "https://ruleset.skk.moe/Clash/domainset/reject.txt": {
-      "sha256": "caa7e7e242f742910f20fef98bf0b12cfe8832a9a7aae6d2cfbc044b126e24b0",
+      "sha256": "c49e9ddea3ed87df5f814af6eb8ed43b82bb70eaed4eec99f699793ae3d46ca5",
       "format": "text",
-      "entries": 148503
+      "entries": 148590
     },
     "https://ruleset.skk.moe/Clash/non_ip/reject.txt": {
       "sha256": "311f9ddd227e92f4daf7416e7f1c55b6a2ce76b4a7f9d20f16815d9cfa1f2c35",
