@@ -1,4 +1,4 @@
-# 上游规则核验摘要: 66a4c684d0d59e7ceaae36e3e0afe0c21258d67aecd9f78c8a1495d00c73e679
+# 上游规则核验摘要: 792c585e48960a7773e4f6f2c611fa6b527425aa056047ba4583eaba8b8bb6ac
 port: 3333
 external-controller: 127.0.0.1:9990
 socks-port: 23456
