@@ -1,10 +1,10 @@
 {
-  "resource_digest": "fce5bed0bfa1d0c5a217c2d649aaf1f401a00b8ee94feca4601267c10818e419",
+  "resource_digest": "a96d079a9efad617868a318dd989c306025fe9fd905d3d6a41ba0b3a51a20271",
   "resources": {
     "https://phishing.army/download/phishing_army_blocklist.txt": {
-      "sha256": "071bacca0cdb226aea3de43cfccc4be73c47ad6411b3de17a938a700afcdb207",
+      "sha256": "2dafd72e797e34fd03e6b2936ba6cefa7aac37a34e8b341d8f82bc5095427af8",
       "format": "text",
-      "entries": 148572
+      "entries": 147958
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs": {
       "sha256": "4eb1cd9f0d95c3fafd0dedf9f4b8b8307b4c4a965d332ad72217f4ad2778c247",
@@ -422,9 +422,9 @@
       "entries": 80
     },
     "https://ruleset-mirror.skk.moe/Clash/domainset/reject.txt": {
-      "sha256": "cded2393eff722a73121fad6442bae733811720e1669439c30eb27774231e353",
+      "sha256": "4c3e281885b4c9e518e05f1be64fb2b8b3e4d6ea6e5649b20c4ff204552fe570",
       "format": "text",
-      "entries": 152408
+      "entries": 152262
     },
     "https://ruleset-mirror.skk.moe/Clash/non_ip/reject.txt": {
       "sha256": "3830ee18e62d0386f9b80f6a7563ce687a74eff8594aa1eeaa09c67cf561aea9",
@@ -432,9 +432,9 @@
       "entries": 374
     },
     "https://ruleset.skk.moe/Clash/domainset/reject.txt": {
-      "sha256": "cded2393eff722a73121fad6442bae733811720e1669439c30eb27774231e353",
+      "sha256": "4c3e281885b4c9e518e05f1be64fb2b8b3e4d6ea6e5649b20c4ff204552fe570",
       "format": "text",
-      "entries": 152408
+      "entries": 152262
     },
     "https://ruleset.skk.moe/Clash/non_ip/reject.txt": {
       "sha256": "3830ee18e62d0386f9b80f6a7563ce687a74eff8594aa1eeaa09c67cf561aea9",
